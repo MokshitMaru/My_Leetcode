@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/MokshitMaru/My_Leetcode/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MokshitMaru/My_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0136-single-number) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
 ## Hash Table
@@ -77,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MokshitMaru/My_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
