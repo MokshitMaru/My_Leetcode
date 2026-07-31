@@ -19,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/MokshitMaru/My_Leetcode/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
