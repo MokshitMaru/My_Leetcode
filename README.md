@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0169-majority-element) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/MokshitMaru/My_Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/MokshitMaru/My_Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/MokshitMaru/My_Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [3151-special-array-i](https://github.com/MokshitMaru/My_Leetcode/tree/master/3151-special-array-i) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/MokshitMaru/My_Leetcode/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/MokshitMaru/My_Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/MokshitMaru/My_Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## String Matching
 |  |
 | ------- |
@@ -120,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2169-count-operations-to-obtain-zero](https://github.com/MokshitMaru/My_Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/MokshitMaru/My_Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 <!---LeetCode Topics End-->
