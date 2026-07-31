@@ -2,7 +2,6 @@ class Solution {
     public int[] replaceElements(int[] arr) {
 
 
-
         if(arr.length==1){
             arr[0]=-1;
             return arr;
