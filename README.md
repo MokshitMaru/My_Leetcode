@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/MokshitMaru/My_Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/MokshitMaru/My_Leetcode/tree/master/0069-sqrtx) |
+| [2169-count-operations-to-obtain-zero](https://github.com/MokshitMaru/My_Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 ## Linked List
 |  |
 | ------- |
@@ -113,5 +114,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2169-count-operations-to-obtain-zero](https://github.com/MokshitMaru/My_Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 <!---LeetCode Topics End-->
