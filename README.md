@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/MokshitMaru/My_Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/MokshitMaru/My_Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
+| [2903-find-indices-with-index-and-value-difference-i](https://github.com/MokshitMaru/My_Leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [3151-special-array-i](https://github.com/MokshitMaru/My_Leetcode/tree/master/3151-special-array-i) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/MokshitMaru/My_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MokshitMaru/My_Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/MokshitMaru/My_Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [2903-find-indices-with-index-and-value-difference-i](https://github.com/MokshitMaru/My_Leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 ## String
 |  |
 | ------- |
