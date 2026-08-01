@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MokshitMaru/My_Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/MokshitMaru/My_Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/MokshitMaru/My_Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/MokshitMaru/My_Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/1848-minimum-distance-to-the-target-element) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MokshitMaru/My_Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
 ## Sorting
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MokshitMaru/My_Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 ## Counting
 |  |
@@ -55,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/MokshitMaru/My_Leetcode/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [2169-count-operations-to-obtain-zero](https://github.com/MokshitMaru/My_Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 ## Linked List
 |  |
@@ -105,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/MokshitMaru/My_Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/MokshitMaru/My_Leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 ## Tree
 |  |
 | ------- |
@@ -126,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Divide and Conquer
 |  |
