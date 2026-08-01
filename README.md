@@ -130,12 +130,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MokshitMaru/My_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0338-counting-bits) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0338-counting-bits) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Divide and Conquer
 |  |
