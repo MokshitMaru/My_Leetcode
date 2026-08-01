@@ -4,8 +4,11 @@ import java.lang.Math;
 class Solution {
     public int[] findIndices(int[] nums, int indexDifference, int valueDifference) {
 
+        int[] answer=new int[2];
 
-        ArrayList<Integer> list = new ArrayList<>();
+        answer[0]=-1;
+        answer[1]=-1;
+
 
         int flag=0;
 
@@ -17,27 +20,18 @@ class Solution {
             for(int j=0;j<nums.length;j++){
                 if(Math.abs(i-j)>=indexDifference && Math.abs(nums[i]-nums[j])>=valueDifference){
                     flag=1;
-                    list.add(i);
-                    list.add(j);
+                    answer[0]=i;
+                    answer[1]=j;
                     break;
 
                 }
-            }
+            } 
             if(flag==1){
                 break;
             }
         }
+    
 
-        if(flag==0){
-            list.add(-1);
-            list.add(-1);
-        }
-        int[] answer=new int[list.size()];
-
-        for(int i=0;i<answer.length;i++){
-            answer[i]=list.get(i);
-        }
-
-        return answer;
+        return answer;   
     }
 }
