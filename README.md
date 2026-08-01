@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
 ## Sorting
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/MokshitMaru/My_Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
 ## Math
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/MokshitMaru/My_Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## Stack
 |  |
@@ -197,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0357-count-numbers-with-unique-digits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
