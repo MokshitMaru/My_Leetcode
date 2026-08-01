@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/MokshitMaru/My_Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/MokshitMaru/My_Leetcode/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/MokshitMaru/My_Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/MokshitMaru/My_Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/1848-minimum-distance-to-the-target-element) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/MokshitMaru/My_Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
 ## Sorting
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/MokshitMaru/My_Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 ## Counting
 |  |
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/MokshitMaru/My_Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/MokshitMaru/My_Leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 ## String
 |  |
@@ -118,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/MokshitMaru/My_Leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/MokshitMaru/My_Leetcode/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Tree
 |  |
 | ------- |
