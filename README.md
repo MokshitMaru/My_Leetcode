@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/MokshitMaru/My_Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MokshitMaru/My_Leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
 ## Sorting
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MokshitMaru/My_Leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 ## Counting
 |  |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/MokshitMaru/My_Leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/MokshitMaru/My_Leetcode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/MokshitMaru/My_Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## Stack
 |  |
