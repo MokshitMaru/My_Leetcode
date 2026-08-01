@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/MokshitMaru/My_Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/MokshitMaru/My_Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/MokshitMaru/My_Leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 ## String
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/MokshitMaru/My_Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/MokshitMaru/My_Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/MokshitMaru/My_Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## Stack
 |  |
