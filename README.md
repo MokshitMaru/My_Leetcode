@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/MokshitMaru/My_Leetcode/tree/master/0268-missing-number) |
+| [0357-count-numbers-with-unique-digits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/MokshitMaru/My_Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 ## Linked List
 |  |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MokshitMaru/My_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0338-counting-bits) |
+| [0357-count-numbers-with-unique-digits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -189,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/MokshitMaru/My_Leetcode/tree/master/0278-first-bad-version) |
+## Backtracking
+|  |
+| ------- |
+| [0357-count-numbers-with-unique-digits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 <!---LeetCode Topics End-->
