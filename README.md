@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/MokshitMaru/My_Leetcode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/MokshitMaru/My_Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/MokshitMaru/My_Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0877-stone-game](https://github.com/MokshitMaru/My_Leetcode/tree/master/0877-stone-game) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/MokshitMaru/My_Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
