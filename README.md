@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/MokshitMaru/My_Leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/MokshitMaru/My_Leetcode/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/MokshitMaru/My_Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/MokshitMaru/My_Leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/MokshitMaru/My_Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/MokshitMaru/My_Leetcode/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/MokshitMaru/My_Leetcode/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 | [3866-first-unique-even-element](https://github.com/MokshitMaru/My_Leetcode/tree/master/3866-first-unique-even-element) |
 ## Sorting
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/MokshitMaru/My_Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/MokshitMaru/My_Leetcode/tree/master/0389-find-the-difference) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/MokshitMaru/My_Leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/MokshitMaru/My_Leetcode/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2784-check-if-array-is-good](https://github.com/MokshitMaru/My_Leetcode/tree/master/2784-check-if-array-is-good) |
 ## Counting
 |  |
@@ -189,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/MokshitMaru/My_Leetcode/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/1929-concatenation-of-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/MokshitMaru/My_Leetcode/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2169-count-operations-to-obtain-zero](https://github.com/MokshitMaru/My_Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/MokshitMaru/My_Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Monotonic Stack
